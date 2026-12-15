@@ -6,7 +6,7 @@
 | **Company** | Bee Better Studios (Brooklyn, NY) |
 | **Channel** | Weekly YouTube series of cinematic ~15 min mini-docs (internet culture, controversial public figures, investigative stories) + shorts for TikTok, Instagram, YouTube Shorts |
 | **Audience** | ~3M TikTok followers (@bee.better.company, @markosbits) |
-| **Status** | Sample in progress; first full episode paid, possible full-time remote after. Whether the sample itself is paid: TBD |
+| **Status** | Sample in progress; first full episode paid, possible full-time remote after. The sample is an unpaid demo edit |
 | **Workspace opened** | 2026-12-15 |
 
 ## Engagement

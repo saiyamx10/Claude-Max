@@ -11,5 +11,5 @@
 - Extra shorts: **$50 CAD each**
 - Turnaround: one episode per week
 - First full episode is paid; possible full-time remote role after
-- **Sample fee: not stated (TBD)**
+- **Sample fee: none, unpaid demo edit**
 - Usage / credit / NDA: TBD
