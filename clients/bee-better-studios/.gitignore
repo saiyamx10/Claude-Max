@@ -1,0 +1,6 @@
+# Large media stays out of git
+projects/*/raw/*
+projects/*/reference/*
+projects/*/assets/*
+projects/*/exports/*
+!projects/*/*/.gitkeep
