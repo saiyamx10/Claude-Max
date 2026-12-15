@@ -3,7 +3,7 @@
 ## 1. Intake
 - [ ] Send client the asset request (BRIEF.md "Inputs needed")
 - [ ] Confirm deadline, fee, revision rounds, delivery format
-- [ ] Receive footage → `raw/`, Episode 1 → `reference/`
+- [ ] Pull script (Google Doc), Camera A+B MXF (Dropbox) → `raw/`; Episode 1 from Frame.io → `reference/`
 - [ ] Verify files play, note frame rate/resolution/codec
 
 ## 2. Style study (Episode 1)

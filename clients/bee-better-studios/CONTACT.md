@@ -1,14 +1,15 @@
 # Contact & Terms
 
-- **Primary:** Markos Bitsakakis — email: TBD · phone: TBD · preferred channel: TBD
-- **Company:** Bee Better Studios, Brooklyn, NY
-- **Channel URL:** TBD
-- **Time zone:** America/New_York (presumed, confirm)
-- **Footage transfer:** TBD (Drive / Frame.io / Dropbox / WeTransfer)
+- **Primary:** Markos Bitsakakis, CEO, Bee Better Studios (Brooklyn) — email: TBD · phone: TBD · preferred channel: TBD
+- **Social:** TikTok @bee.better.company, @markosbits (~3M followers)
+- **YouTube channel URL:** TBD
+- **Time zone:** TBD
+- **Asset transfer:** style reference on Frame.io; script on Google Docs; Camera A/B MXF files on Dropbox
 
-## Commercial (not yet discussed — do not assume)
-- Sample fee: TBD (paid trial vs. free)
-- Weekly rate / per-episode / per-short: TBD
-- Turnaround per episode: TBD
-- Revision rounds included: TBD
+## Commercial
+- Quoted rate (Markos called it reasonable): **$1,000 CAD per 15-min episode + 3 shorts** — story edit, colour, sound design and music, graphics, captions, 2 revision rounds
+- Extra shorts: **$50 CAD each**
+- Turnaround: one episode per week
+- First full episode is paid; possible full-time remote role after
+- **Sample fee: not stated (TBD)**
 - Usage / credit / NDA: TBD
